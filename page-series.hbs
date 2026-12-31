@@ -18,7 +18,11 @@
 
     <div class="gh-canvas">
         <div class="gh-series-feed">
-            {{#get "tags" filter="visibility:public+slug:-portfolio" limit="100" order="name asc"}}
+            {{!-- 
+            change slug to change the series you want to display
+            {{#get "tags" filter="visibility:public+slug:[tag1,tag2,tag3]" limit="100" order="name asc"}}
+            --}}
+            {{#get "tags" filter="visibility:public+slug:[stepbystep,golang]" limit="100"}}
                 {{#foreach tags}}
                     {{#get "posts" filter="tag:{{slug}}+tag:hash-series" include="tags" limit="100" order="published_at asc"}}
                         {{#if posts}}
