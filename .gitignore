@@ -40,5 +40,5 @@ config.json
 changelog.md
 changelog.md.bk
 
-# Custom (Google AdSense)
-ads.txt
+# Custom
+ads.txt #for google adsense
